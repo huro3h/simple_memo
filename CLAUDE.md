@@ -11,6 +11,27 @@ Chrome 拡張機能のシンプルなメモアプリ。`manifest.json` / `popup.
 | `popup.css` | スタイル定義 |
 | `popup.js` | ロジック全体。Chrome Storage API でデータ永続化 |
 
+## アイコン
+
+拡張機能アイコンのソースは `icons/icon.svg` の1枚だけで、そこから 16/32/48/128px の PNG を
+書き出す。書式(背景なし・24x24 viewBox・単色ストローク `#1A73E8`)と書き出し手順は
+ワークスペース共通のため、**ルール5** を参照(skill: `projects-workspace`)。手順を再掲しない。
+
+ポップアップ内の操作ボタン(＋ / コピー / 編集 / 削除など)は別系統で、下の
+「アイコン一覧」の表を参照。こちらは Feather Icons 系のインライン SVG。
+
+## バージョニングとリリースノート
+
+手順(Keep a Changelog + SemVer、`CHANGELOG.md` の `[Unreleased]`、`manifest.json` の
+`version` 更新、注釈付きタグ)はワークスペース共通のため、**ルール4** を参照
+(skill: `projects-workspace`)。手順を再掲しない。
+
+このプロジェクト固有の事情: **`1.0.0` はブートストラップリリース**。2026-09-13 以前は
+CHANGELOG もタグも無かったため、それまでの全機能と同日追加したアイコンをまとめて
+1つの「初回リリース」として切った(コミット単位で遡って書き起こしていない)。
+`1.0.0` はこのリポジトリで初めてのタグ。`CHANGELOG.md` の末尾に `[x.y.z]: <url>` の
+比較リンク定義は置いていない。
+
 ## データ構造
 
 メモは `chrome.storage.local` に `{ memos: Memo[] }` 形式で保存。
