@@ -15,7 +15,6 @@ body {
   padding: 16px;
 }
 
-/* 入力エリア */
 .input-area {
   display: flex;
   flex-direction: column;
@@ -63,7 +62,6 @@ body {
   background: #357abd;
 }
 
-/* メモ一覧 */
 .memo-list {
   display: flex;
   flex-direction: column;
@@ -79,7 +77,6 @@ body {
   padding: 20px 0;
 }
 
-/* メモアイテム */
 .memo-item {
   background: #fff;
   border: 1px solid #e0e0e0;
@@ -271,7 +268,6 @@ body {
   color: #fff;
 }
 
-/* Export / Import エリア */
 .io-area {
   display: flex;
   gap: 8px;
